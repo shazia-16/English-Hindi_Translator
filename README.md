@@ -25,7 +25,7 @@ english_to_hindi_translator/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/shazia-16/english-to-hindi-translator.git
+   https://github.com/shazia-16/English-Hindi_Translator.git
    cd english-to-hindi-translator
    ```
 
